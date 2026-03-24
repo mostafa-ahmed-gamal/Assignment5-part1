@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign-up Form</title>
+</head>
+<body>
+    <form action="#" method="post" >
+        <fieldset>
+            <legend>Personal Information</legend>
+            <br>
+            <label for="full name">Full Name</label>
+            <input id="full name" type="text" name="Full Name" minlength="5" maxlength="15" required>
+            <br><br>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="Email" autocomplete="email" required>
+            <br><br>
+            <label for="password">Password</label>
+            <input id="password" type="password" name="Password" minlength="8" maxlength="16" required>
+            <br><br>
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" name="Phone" placeholder="Enter Your Phon Number">
+            <br><br>
+            <label for="Website">Website</label>
+            <input id="Website" type="url" name="Website" placeholder="http://www.example.com">
+            <br><br>
+            <label for="Date">Birth Date</label>
+            <input id="Date" type="date" name="Birth Date" min="1/1/1950" max="3/24/2026">
+        </fieldset>
+
+        <p>Gender</p>
+        <input id="male" type="radio" name="Gender" value="male">
+        <label for="male">male</label>
+        <br>
+        <input id="female" type="radio" name="Gender" value="female">
+        <label for="female">female</label>
+        <br>
+        <input id="other" type="radio" name="Gender" value="other">
+        <label for="other">other</label>
+        <br><br>
+        <p>Newletter</p>
+        <input id="news1" type="checkbox" name="Newletter" value="">
+        <label for="news1">Tech News</label>
+        <br>
+        <input id="news2" type="checkbox" name="Newletter" value="">
+        <label for="news2">Daily Updates</label>
+        <br>
+        <input id="news3" type="checkbox" name="Newletter" value="">
+        <label for="news3">Smart Trends</label>
+        <br>
+        <input id="news4" type="checkbox" name="Newletter" value="">
+        <label for="news4">Future Insights</label>
+        <br>
+        <input id="news5" type="checkbox" name="Newletter" value="">
+        <label for="news5">Digital World</label>
+        <br><br>
+
+        <label for="country">country:</label>
+        <select name="country" id="country">
+            <option value="">-- Select Your country --</option>
+            <option value="eg" selected>Egypt</option>
+            <option value="ja">Japan</option>
+            <option value="br">Brazil</option>
+            <option value="ca">Canada</option>
+        </select>
+        <br><br>
+        <label for="favority-language">Favority Language:</label>
+        <input list="Language" id="favority-language" name="favoritylanguage">
+        <datalist id="Language">
+            <option value="HTML">
+            <option value="CSS">
+            <option value="Java Script">
+            <option value="Python">
+            <option value="C++">
+        </datalist>
+        <br><br>
+        <button type="submit">Create Account</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
